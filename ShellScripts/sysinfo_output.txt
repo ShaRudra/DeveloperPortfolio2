@@ -1,0 +1,26 @@
+========================================
+       SYSTEM INFORMATION REPORT
+========================================
+Name: Rudra Sharma
+Roll Number: 2601730037
+Date: Tue Dec  1 00:02:22 IST 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: 13th Gen Intel(R) Core(TM) i7-13620H
+Number of CPU Threads: 16
+
+---------- MEMORY INFORMATION ----------
+Total Physical Memory: 15.7 GB
+
+---------- TOP 3 PROCESSES ----------
+
+ProcessName    Id       CPU
+-----------    --       ---
+brave        2504    405.25
+brave       14816     346.5
+brave        9836 340.34375
+
+
+========================================
+Report generated successfully!
+========================================
