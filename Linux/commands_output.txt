@@ -1,0 +1,65 @@
+===== HOME DIRECTORY CONTENTS =====
+total 20055
+drwxr-xr-x 1 rudra 197612        0 Nov 30 23:17 ./
+drwxr-xr-x 1 rudra 197612        0 Jul  1 11:25 ../
+drwxr-xr-x 1 rudra 197612        0 Jul 19 14:33 .android/
+drwxr-xr-x 1 rudra 197612        0 Sep  4 19:29 .arduinoIDE/
+-rw-r--r-- 1 rudra 197612     9522 Nov 30 23:35 .bash_history
+drwxr-xr-x 1 rudra 197612        0 Jun  1 09:44 .cache/
+drwxr-xr-x 1 rudra 197612        0 Nov 25 11:41 .config/
+-rw-r--r-- 1 rudra 197612       89 Oct 31 20:19 .gitconfig
+drwxr-xr-x 1 rudra 197612        0 Jun  9 09:07 .insomniac/
+-rw-r--r-- 1 rudra 197612       26 Nov 30 23:17 .lesshst
+drwxr-xr-x 1 rudra 197612        0 May 31  2026 .openjfx/
+drwxr-xr-x 1 rudra 197612        0 Nov 12 21:25 .ssh/
+drwxr-xr-x 1 rudra 197612        0 May 31  2026 AppData/
+drwxr-xr-x 1 rudra 197612        0 Jul 29 15:33 Apple/
+lrwxrwxrwx 1 rudra 197612       30 May 31  2026 Application Data -> /c/Users/rudra/AppData/Roaming/
+drwxr-xr-x 1 rudra 197612        0 May 31  2026 Contacts/
+lrwxrwxrwx 1 rudra 197612       58 May 31  2026 Cookies -> /c/Users/rudra/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 rudra 197612        0 Nov 30 23:35 Desktop/
+drwxr-xr-x 1 rudra 197612        0 May 31  2026 Documents/
+drwxr-xr-x 1 rudra 197612        0 Nov 30 23:14 Downloads/
+drwxr-xr-x 1 rudra 197612        0 May 31  2026 Favorites/
+drwxr-xr-x 1 rudra 197612        0 May 31  2026 Links/
+lrwxrwxrwx 1 rudra 197612       28 May 31  2026 Local Settings -> /c/Users/rudra/AppData/Local/
+drwxr-xr-x 1 rudra 197612        0 May 31  2026 Music/
+lrwxrwxrwx 1 rudra 197612       24 May 31  2026 My Documents -> /c/Users/rudra/Documents/
+-rw-r--r-- 1 rudra 197612 12845056 Nov 29 21:36 NTUSER.DAT
+-rw-r--r-- 1 rudra 197612    65536 May 31  2026 NTUSER.DAT{c182ccf3-8930-11f0-ad10-b99fc0ef44d0}.TM.blf
+-rw-r--r-- 1 rudra 197612   524288 May 31  2026 NTUSER.DAT{c182ccf3-8930-11f0-ad10-b99fc0ef44d0}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 rudra 197612   524288 May 31  2026 NTUSER.DAT{c182ccf3-8930-11f0-ad10-b99fc0ef44d0}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 rudra 197612       66 May 31  2026 NetHood -> /c/Users/rudra/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 rudra 197612        0 May 31  2026 OneDrive/
+drwxr-xr-x 1 rudra 197612        0 Nov 15 17:50 Postman/
+lrwxrwxrwx 1 rudra 197612       66 May 31  2026 PrintHood -> /c/Users/rudra/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+drwxr-xr-x 1 rudra 197612        0 Sep  4 16:35 PycharmProjects/
+lrwxrwxrwx 1 rudra 197612       55 May 31  2026 Recent -> /c/Users/rudra/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 rudra 197612        0 Nov 28 20:20 Saved Games/
+drwxr-xr-x 1 rudra 197612        0 May 31  2026 Searches/
+lrwxrwxrwx 1 rudra 197612       55 May 31  2026 SendTo -> /c/Users/rudra/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 rudra 197612       59 May 31  2026 Start Menu -> /c/Users/rudra/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 rudra 197612       58 May 31  2026 Templates -> /c/Users/rudra/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 rudra 197612        0 Oct 27 17:08 Videos/
+drwxr-xr-x 1 rudra 197612        0 Jun  1 12:18 ansel/
+-rw-r--r-- 1 rudra 197612    50813 Nov 27 17:01 battery-report.html
+drwxr-xr-x 1 rudra 197612        0 Oct 31 20:45 cse103_lab/
+-rw-r--r-- 1 rudra 197612    36707 Jun 12 20:50 energy-report.html
+-rw-r--r-- 1 rudra 197612  3325952 May 31  2026 ntuser.dat.LOG1
+-rw-r--r-- 1 rudra 197612  3080192 May 31  2026 ntuser.dat.LOG2
+-rw-r--r-- 1 rudra 197612       20 May 31  2026 ntuser.ini
+===== RUNNING PROCESSES (FIRST 10) =====
+     UID     PID    PPID  TTY        STIME COMMAND
+   rudra     706     387 pty0     23:55:59 head -10 
+   rudra     705     387 pty0     23:55:59 ps -ef 
+   rudra     387     386 pty0     23:36:24 /usr/bin/bash --login -i 
+   rudra     386       1 ?        23:36:24 usr/bin/mintty --nodaemon -o AppID=GitForWindows.Bash -o AppLaunchCmd=C:\Program Files\Git\git-bash.exe -o AppName=Git Bash -i C:\Program Files\Git\git-bash.exe --store-taskbar-properties -- /usr/bin/bash --login -i 
+===== SYSTEM INFORMATION =====
+MINGW64_NT-10.0-26300 Rudra-s 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+===== MEMORY INFORMATION =====
+
+TotalVisibleMemorySize FreePhysicalMemory
+---------------------- ------------------
+              16457592            6659496
+
+
